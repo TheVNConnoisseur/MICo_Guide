@@ -34,6 +34,7 @@ Repository with information related to the **MICo engine**, used in [Valkyria](h
       - [ ] Version 4
       - [ ] Version 5
 - [X] Initialization files
+- [ ] Script files
 
 ## Files included
 
@@ -48,7 +49,9 @@ Repository with information related to the **MICo engine**, used in [Valkyria](h
   - IDA decompilation of the game's executable
 
 - [Nihiki no Marionette -Kouki Naru Shimai no Songen Houkai-](https://vndb.org/v55358)
-  - 010 Editor .csv file of bookmarks of system.dat file
+  - 010 Editor .csv file of bookmarks
+    - system.dat
+    - seen0002.sdt (indicates the beginning of all opcodes)
   - IDA decompilation of the game's executable
   - `MICo_Debug.ini` sample file
 

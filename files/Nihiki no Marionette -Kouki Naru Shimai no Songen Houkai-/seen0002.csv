@@ -1,0 +1,1560 @@
+Name,Value,Start,Size,Type,Color
+DebugIf{[2],,22Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2A5h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2B1h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2BFh,2h,char,Fg: Bg:0x0000FF
+if{[0],,2CBh,0h,char,Fg: Bg:0x0000FF
+if{[1],
+,2CCh,1h,char,Fg: Bg:0x0000FF
+}[2],��,2FBh,2h,char,Fg: Bg:0x0000FF
+}[2],��,324h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,350h,2h,char,Fg: Bg:0x0000FF
+}[2],��,35Ch,2h,char,Fg: Bg:0x0000FF
+}[2],��,364h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF,2590,36Ch,2h,ushort,Fg: Bg:0x0000FF
+DispWait,3329,36Eh,2h,ushort,Fg: Bg:0x0000FF
+SetKeyInputCallLabel,2575,370h,2h,ushort,Fg: Bg:0x0000FF
+SetKeyInputCallLabel,2575,38Eh,2h,ushort,Fg: Bg:0x0000FF
+SetKeyInput,2574,3B9h,2h,ushort,Fg: Bg:0x0000FF
+SetDisplay,2560,3C5h,2h,ushort,Fg: Bg:0x0000FF
+},65534,3CCh,2h,ushort,Fg: Bg:0x0000FF
+},65534,3D4h,2h,ushort,Fg: Bg:0x0000FF
+empty opcodes[8],,3DCh,8h,char,Fg: Bg:0x00BF60
+if{[0],,3E4h,0h,char,Fg: Bg:0x0000FF
+if{[1],
+,3E5h,1h,char,Fg: Bg:0x0000FF
+[] = Num[2],,3F8h,2h,char,Fg: Bg:0x0000FF
+empty opcodes[4],�,414h,4h,char,Fg: Bg:0x00BF60
+}[2],��,41Eh,2h,char,Fg: Bg:0x0000FF
+if{[0],,426h,0h,char,Fg: Bg:0x0000FF
+if{[1],
+,427h,1h,char,Fg: Bg:0x0000FF
+}[2],��,440h,2h,char,Fg: Bg:0x0000FF
+if{[0],,448h,0h,char,Fg: Bg:0x0000FF
+if{[1],
+,449h,1h,char,Fg: Bg:0x0000FF
+}[2],��,462h,2h,char,Fg: Bg:0x0000FF
+if{[0],,46Ah,0h,char,Fg: Bg:0x0000FF
+if{[1],
+,46Bh,1h,char,Fg: Bg:0x0000FF
+}[2],��,484h,2h,char,Fg: Bg:0x0000FF
+DebugMessage[2],,48Ch,2h,char,Fg: Bg:0x0000FF
+}[2],��,4A4h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,4B2h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4BEh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,4C6h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,4D2h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,4DEh,2h,char,Fg: Bg:0x0000FF
+SetSkip[2],
+,4E0h,2h,char,Fg: Bg:0x0000FF
+InsKeySelect[2],
+,4E7h,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,4EEh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,50Ah,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,511h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,518h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,52Ch,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,52Eh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,53Ah,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,546h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,552h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,568h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,574h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,585h,2h,char,Fg: Bg:0x0000FF
+}[2],��,593h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,5A3h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,5AFh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,5BBh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,5C7h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,5D3h,2h,char,Fg: Bg:0x0000FF
+AniMovePlay[2],,5FBh,2h,char,Fg: Bg:0x0000FF
+}[2],��,60Ch,2h,char,Fg: Bg:0x0000FF
+LoadOBJAniFrame[2],I,61Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,62Bh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,633h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,644h,2h,char,Fg: Bg:0x0000FF
+}[2],��,652h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,65Ch,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,668h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,674h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,680h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,69Ah,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,6A6h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,6B7h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,6C7h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,6D3h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,6DFh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,6EBh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,705h,2h,char,Fg: Bg:0x0000FF
+empty opcodes[22],	,70Ch,16h,char,Fg: Bg:0x00BF60
+ShowOBJ[2],,722h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,732h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,73Eh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,74Ah,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,756h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,76Eh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,77Ah,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,78Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,79Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,7A7h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,7B3h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,7BFh,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,7D9h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,7E5h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,7F6h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,806h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,812h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,81Eh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,82Ah,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,83Eh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,84Ah,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,85Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,87Fh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,88Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,897h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,8A3h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,8BDh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,8C9h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,8DAh,2h,char,Fg: Bg:0x0000FF
+}[2],��,8E8h,2h,char,Fg: Bg:0x0000FF
+if{[0],,8F0h,0h,char,Fg: Bg:0x0000FF
+if{[1],
+,8F1h,1h,char,Fg: Bg:0x0000FF
+[] = Num[2],,906h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,912h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,91Eh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,92Ah,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,942h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,94Eh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,95Fh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,96Fh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,97Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,987h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,993h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,9AFh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,9BBh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,9CCh,2h,char,Fg: Bg:0x0000FF
+}[2],��,9DAh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,9E4h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,9F0h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,9FCh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,A08h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,A22h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,A2Eh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,A3Fh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,A4Fh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,A5Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,A67h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,A73h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,A95h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,AA1h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,AB2h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,AC2h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,ACEh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,ADAh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,AE6h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,B08h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,B14h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,B25h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,B35h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,B41h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,B4Dh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,B59h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,B79h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,B85h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,B96h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,BA6h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,BB2h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,BBEh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,BCAh,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,BECh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,BF8h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,C09h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,C19h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,C25h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,C31h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,C3Dh,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,C59h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,C65h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,C76h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,C9Ah,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,CA6h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,CB2h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,CBEh,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,CE0h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,CECh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,CFDh,2h,char,Fg: Bg:0x0000FF
+}[2],��,D0Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,D29h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,D35h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,D41h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,D4Dh,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,D6Dh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,D79h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,D8Ah,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,D9Ah,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,DA6h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,DB2h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,DBEh,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,DE2h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,DEEh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,DFFh,2h,char,Fg: Bg:0x0000FF
+}[2],��,E0Dh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,E17h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,E23h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,E2Fh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,E3Bh,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,E5Dh,2h,char,Fg: Bg:0x0000BF
+ObjPosDest[2],,E69h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,E7Ah,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,EB3h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,EBFh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,ECBh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,ED7h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,EF5h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,F01h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,F12h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,F22h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,F2Eh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,F3Ah,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,F46h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,F6Ch,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,F78h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,F89h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,F99h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,FA5h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,FB1h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,FBDh,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,FE3h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,FEFh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,1000h,2h,char,Fg: Bg:0x0000FF
+}[2],��,100Eh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,101Eh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,102Ah,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1036h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,1042h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,1066h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,1072h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,1083h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1091h,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,10AFh,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,10C0h,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,10D1h,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,10E2h,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,10F3h,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,1104h,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,1129h,2h,char,Fg: Bg:0x0000FF
+}[2],��,113Ah,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,1156h,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,1167h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1178h,2h,char,Fg: Bg:0x0000FF
+ObjPosDestOffset[2],,1180h,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,1191h,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,119Dh,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,11A9h,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,11B5h,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,11C1h,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,11CDh,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,11EDh,2h,char,Fg: Bg:0x0000FF
+}[2],��,11F9h,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,1215h,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,1221h,2h,char,Fg: Bg:0x0000FF
+}[2],��,122Dh,2h,char,Fg: Bg:0x0000FF
+ObjAlpha[2],.,1235h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1241h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,1249h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,124Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1259h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1265h,2h,char,Fg: Bg:0x0000FF
+EFObjAlpha[2],,1285h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1291h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,129Bh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,12C9h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,12DAh,2h,char,Fg: Bg:0x0000FF
+BgmPlay[2],,12EFh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,12F6h,2h,char,Fg: Bg:0x0000FF
+}[2],��,12F8h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1300h,2h,char,Fg: Bg:0x0000FF
+else{[2],>
+,1308h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,130Eh,2h,char,Fg: Bg:0x0000FF
+SubProcLabel[2],
+,1322h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1344h,2h,char,Fg: Bg:0x0000FF
+}[2],��,134Ch,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1354h,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,1368h,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,1383h,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,139Eh,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,13B9h,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,13D4h,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,13EFh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,140Ah,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,141Eh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1439h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1441h,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,1455h,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,1470h,2h,char,Fg: Bg:0x0000FF
+}[2],��,148Bh,2h,char,Fg: Bg:0x0000FF
+EFSObjPosDestOffset[2],,1493h,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,14AEh,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,14BFh,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,14D0h,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,14E1h,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,14F2h,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,1503h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1514h,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,1528h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1539h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1541h,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,1555h,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,1566h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1577h,2h,char,Fg: Bg:0x0000FF
+EFSObjAlpha[2],,157Fh,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,1590h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1592h,2h,char,Fg: Bg:0x0000FF
+InsKeySelect[2],
+,159Ah,2h,char,Fg: Bg:0x0000FF
+SetSkip[2],
+,15A1h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,15A8h,2h,char,Fg: Bg:0x0000FF
+StopButton[2],'
+,15B4h,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,15BBh,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,1618h,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,1675h,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,16D0h,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,172Dh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1784h,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,1798h,2h,char,Fg: Bg:0x0000FF
+}[2],��,17F5h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,17F7h,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,1811h,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,186Ch,2h,char,Fg: Bg:0x0000FF
+}[2],��,18CBh,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,18D3h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,1930h,2h,char,Fg: Bg:0x0000FF
+SaveFileChk[2],
+,1932h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1945h,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,1959h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,19C2h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,19D6h,2h,char,Fg: Bg:0x0000FF
+SetButtonChain[2],"
+,19EAh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1A1Fh,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,1A27h,2h,char,Fg: Bg:0x0000FF
+SetButtonChain[2],"
+,1A2Dh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1A5Dh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1A65h,2h,char,Fg: Bg:0x0000FF
+else{[2],>
+,1A6Dh,2h,char,Fg: Bg:0x0000FF
+SetButtonChain[2],"
+,1A73h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1A9Eh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1AA6h,2h,char,Fg: Bg:0x0000FF
+else{[2],>
+,1AAEh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1AB4h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1AC8h,2h,char,Fg: Bg:0x0000FF
+SetButtonChain[2],"
+,1ADCh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1B0Ch,2h,char,Fg: Bg:0x0000FF
+else{[2],>
+,1B14h,2h,char,Fg: Bg:0x0000FF
+SetButtonChain[2],"
+,1B1Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,1B45h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1B4Dh,2h,char,Fg: Bg:0x0000FF
+else{[2],>
+,1B55h,2h,char,Fg: Bg:0x0000FF
+SetButtonChain[2],"
+,1B5Bh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1B81h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1B89h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF[2],
+,1B91h,2h,char,Fg: Bg:0x0000FF
+StopButton[2],'
+,1B93h,2h,char,Fg: Bg:0x0000FF
+SetKeyInputCallLabel[2],
+,1B9Ah,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1BB8h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1BC4h,2h,char,Fg: Bg:0x0000FF
+WaitNotSkip[2],K
+,1BE6h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1BEDh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1BF5h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1C09h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,1C1Dh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1C1Fh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1C2Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1C37h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,1C43h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,1C5Ah,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,1C66h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,1C77h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,1C83h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1C85h,2h,char,Fg: Bg:0x0000FF
+else{[2],>
+,1C8Dh,2h,char,Fg: Bg:0x0000FF
+AniMovePlay[2],,1C93h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,1CAFh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,1CC0h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1CCCh,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,1CD4h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1CD6h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1CDEh,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,1CF2h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1CF4h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1D00h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1D0Ch,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,1D18h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,1D30h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,1D3Ch,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,1D4Dh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,1D59h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,1D5Bh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1D5Dh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1D65h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1D87h,2h,char,Fg: Bg:0x0000FF
+EFSObjColor[2],,1D9Bh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1DD4h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1DDCh,2h,char,Fg: Bg:0x0000FF
+EFSObjColor[2],,1DF0h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1E29h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,1E31h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1E33h,2h,char,Fg: Bg:0x0000FF
+EFSObjColor[2],,1E47h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1E80h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1E88h,2h,char,Fg: Bg:0x0000FF
+EFSObjColor[2],,1E9Ch,2h,char,Fg: Bg:0x0000FF
+}[2],��,1ED5h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,1EDDh,2h,char,Fg: Bg:0x0000FF
+}[2],��,1EDFh,2h,char,Fg: Bg:0x0000FF
+Loop[2],Q
+,1EE7h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,1EE9h,2h,char,Fg: Bg:0x0000FF
+GetProcOrgData[2],
+,1EEBh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,1EF2h,2h,char,Fg: Bg:0x0000FF
+Num - Num[2],	,1EFEh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,1F0Fh,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF[2],
+,1F1Bh,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,1F1Dh,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,1F1Fh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,1F21h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,1F2Dh,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,1F44h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1F59h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,1F6Dh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,1F79h,2h,char,Fg: Bg:0x0000FF
+}[2],��,1F8Fh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,1F97h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,1FABh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,1FB7h,2h,char,Fg: Bg:0x0000FF
+Num / Num[2],,1FC8h,2h,char,Fg: Bg:0x0000FF
+empty opcodes[4],(,1FD9h,4h,char,Fg: Bg:0x00BF60
+DebugIF[2],,1FDDh,2h,char,Fg: Bg:0x0000FF
+empty opcodes[6],,1FE3h,6h,char,Fg: Bg:0x00BF60
+AudioRepeat[2],,1FE9h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,1FF5h,2h,char,Fg: Bg:0x0000FF
+}[2],��,200Bh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2013h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2027h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2033h,2h,char,Fg: Bg:0x0000FF
+}[2],��,2049h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2051h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2065h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2071h,2h,char,Fg: Bg:0x0000FF
+Num / Num[2],,2082h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,2093h,2h,char,Fg: Bg:0x0000FF
+GetProcOrgData[2],
+,2095h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,209Ch,2h,char,Fg: Bg:0x0000FF
+Num - Num[2],	,20A8h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,20B9h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF[2],
+,20C5h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,20C7h,2h,char,Fg: Bg:0x0000FF
+ReleaseProc[2],
+,20C9h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,20CBh,2h,char,Fg: Bg:0x0000FF
+GetProcOrgData[2],
+,20CDh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,20D4h,2h,char,Fg: Bg:0x0000FF
+Num - Num[2],	,20E0h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,20F1h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,20FDh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,20FFh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,210Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2117h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,2123h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,2148h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,2154h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2165h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,2171h,2h,char,Fg: Bg:0x0000FF
+GetSaveTextNameOBJ[2],,2173h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,21E0h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,21F1h,2h,char,Fg: Bg:0x0000FF
+GetSaveTextOBJ[2],,21FDh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,226Ah,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,227Bh,2h,char,Fg: Bg:0x0000FF
+GetSaveCG[2],,2287h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,229Ah,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,22ABh,2h,char,Fg: Bg:0x0000FF
+GetSaveTime[2],,22B7h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,22E3h,2h,char,Fg: Bg:0x0000FF
+TextOBJ[2],,2322h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,2388h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2399h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF[2],
+,23A5h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,23A7h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,23A9h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,23ABh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,23B7h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,23CEh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,23E3h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,23F7h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2403h,2h,char,Fg: Bg:0x0000FF
+}[2],��,2419h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2421h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2435h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2441h,2h,char,Fg: Bg:0x0000FF
+}[2],��,2457h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,245Fh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2473h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,247Fh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2495h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,249Dh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,24B1h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,24BDh,2h,char,Fg: Bg:0x0000FF
+}[2],��,24D3h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,24DBh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,24EFh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,24FBh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2511h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,2519h,2h,char,Fg: Bg:0x0000FF
+ReleaseProc[2],
+,251Bh,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,251Dh,2h,char,Fg: Bg:0x0000FF
+GetProcOrgData[2],
+,251Fh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2526h,2h,char,Fg: Bg:0x0000FF
+Num - Num[2],	,2532h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2543h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,254Fh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2563h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,256Ah,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2571h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2578h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,257Fh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2586h,2h,char,Fg: Bg:0x0000FF
+empty opcode[2],,258Ch,2h,char,Fg: Bg:0x00BF60
+ProcPriorityOFF[2],
+,258Eh,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,2590h,2h,char,Fg: Bg:0x0000FF
+ReleaseProc[2],
+,2592h,2h,char,Fg: Bg:0x0000FF
+ReleaseButtonAllNoReset[2],�,2594h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2596h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,25A2h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,25A4h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,25A6h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,25B2h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,25C8h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,25DDh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,25F1h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,25FDh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2613h,2h,char,Fg: Bg:0x0000FF
+id{[2],=
+,261Bh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,262Fh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,263Bh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2651h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2659h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,266Dh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2679h,2h,char,Fg: Bg:0x0000FF
+}[2],��,268Fh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2697h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,26ABh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,26B7h,2h,char,Fg: Bg:0x0000FF
+}[2],��,26CDh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,26D5h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,26E9h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,26F5h,2h,char,Fg: Bg:0x0000FF
+}[2],��,270Bh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,2713h,2h,char,Fg: Bg:0x0000FF
+BgmStop[2],,2715h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2717h,2h,char,Fg: Bg:0x0000FF
+AudioFadeInTime[2],,2723h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,272Fh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2731h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,273Dh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2749h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,2755h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,276Ah,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,2776h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2787h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,2793h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,2795h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2797h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,27A3h,2h,char,Fg: Bg:0x0000FF
+EFAllAlpha[2],,27B7h,2h,char,Fg: Bg:0x0000FF
+}[2],��,27BEh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,27C6h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,27C8h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,27CAh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,27D1h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,27D8h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,27DFh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,27E6h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,27EDh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,27F4h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,27FBh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2802h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2809h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2810h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2817h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,281Eh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2825h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,282Ch,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2833h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,283Ah,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2841h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2848h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,284Fh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2856h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,285Dh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2864h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,286Bh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2872h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2879h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2880h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2887h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,288Eh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2895h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,289Ch,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,28A3h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,28AAh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,28ACh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,28B8h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,28C4h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,28D0h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,28E5h,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,28F1h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2902h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,290Eh,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,2910h,2h,char,Fg: Bg:0x0000FF
+SystemResetEx[2],
+,2912h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,2914h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2916h,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,2922h,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,293Eh,2h,char,Fg: Bg:0x0000FF
+SetKeyInputCallLabel[2],
+,2959h,2h,char,Fg: Bg:0x0000FF
+SetKeyInputCallLabel[2],
+,2977h,2h,char,Fg: Bg:0x0000FF
+SetKeyInput[2],
+,29A2h,2h,char,Fg: Bg:0x0000FF
+SelEXflgparm[2],,29AEh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,29B5h,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,29C9h,2h,char,Fg: Bg:0x0000FF
+}[2],��,29F4h,2h,char,Fg: Bg:0x0000FF
+ClearKeyPushDT[2],�,29FCh,2h,char,Fg: Bg:0x0000FF
+Jump[2],H
+,29FEh,2h,char,Fg: Bg:0x0000FF
+ReleaseButtonAllNoReset[2],�,2A05h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,2A07h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,2A09h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2A0Bh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,2A17h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,2A2Dh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2A42h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2A56h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2A62h,2h,char,Fg: Bg:0x0000FF
+}[2],��,2A78h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2A80h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2A94h,2h,char,Fg: Bg:0x0000FF
+AudioPlay,0,2AA0h,1h,char,Fg: Bg:0x0000FF
+}[2],��,2AB6h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2ABEh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2AD2h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2ADEh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2AF4h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2AFCh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2B10h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2B1Ch,2h,char,Fg: Bg:0x0000FF
+}[2],��,2B32h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2B3Ah,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2B4Eh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2B5Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,2B70h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,2B78h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2B7Ah,2h,char,Fg: Bg:0x0000FF
+JumpLabel[2],I
+,2B86h,2h,char,Fg: Bg:0x0000FF
+ReleaseButtonNoReset[2],�,2BA4h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2BABh,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,2BB7h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,2BB9h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2BBBh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,2BC7h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,2BDDh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2BF2h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2C06h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2C12h,2h,char,Fg: Bg:0x0000FF
+}[2],��,2C28h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2C30h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2C44h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2C50h,2h,char,Fg: Bg:0x0000FF
+}[2],��,2C66h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2C6Eh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2C82h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2C8Eh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2CA4h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2CACh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2CC0h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2CCCh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2CE2h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2CEAh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2CFEh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2D0Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,2D20h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,2D28h,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,2D2Ah,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2D41h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2D55h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2D61h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,2D6Dh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2D6Fh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2D77h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2D7Eh,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2D85h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2D8Ch,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,2D93h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,2D9Ah,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,2D9Ch,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2E05h,2h,char,Fg: Bg:0x0000FF
+return[2],G
+,2E11h,2h,char,Fg: Bg:0x0000FF
+ReleaseButtonAllNoReset[2],�,2E13h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,2E15h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,2E17h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2E19h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,2E25h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,2E3Bh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2E50h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2E64h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2E70h,2h,char,Fg: Bg:0x0000FF
+}[2],��,2E86h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2E8Eh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2EA2h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2EAEh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2EC4h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2ECCh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2EE0h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2EECh,2h,char,Fg: Bg:0x0000FF
+}[2],��,2F02h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2F0Ah,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2F1Eh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2F2Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,2F40h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2F48h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,2F5Ch,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,2F68h,2h,char,Fg: Bg:0x0000FF
+}[2],��,2F7Eh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,2F86h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,2F88h,2h,char,Fg: Bg:0x0000FF
+JumpLabel[2],I
+,2F94h,2h,char,Fg: Bg:0x0000FF
+ReleaseButtonAllNoReset[2],�,2FB3h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,2FB5h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,2FB7h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,2FB9h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,2FC5h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,2FDBh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,2FF0h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3004h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3010h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3026h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,302Eh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3042h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,304Eh,2h,char,Fg: Bg:0x0000FF
+}[2],��,3064h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,306Ch,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3080h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,308Ch,2h,char,Fg: Bg:0x0000FF
+}[2],��,30A2h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,30AAh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,30BEh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,30CAh,2h,char,Fg: Bg:0x0000FF
+}[2],��,30E0h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,30E8h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,30FCh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3108h,2h,char,Fg: Bg:0x0000FF
+}[2],��,311Eh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,3126h,2h,char,Fg: Bg:0x0000FF
+JumpLabel[2],I
+,3128h,2h,char,Fg: Bg:0x0000FF
+ReleaseButtonAllNoReset[2],�,3141h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,3143h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,3145h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,3147h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,3153h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,3169h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,317Eh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3192h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,319Eh,2h,char,Fg: Bg:0x0000FF
+}[2],��,31B4h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,31BCh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,31D0h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,31DCh,2h,char,Fg: Bg:0x0000FF
+}[2],��,31F2h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,31FAh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,320Eh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,321Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,3230h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3238h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,324Ch,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3258h,2h,char,Fg: Bg:0x0000FF
+}[2],��,326Eh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3276h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,328Ah,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3296h,2h,char,Fg: Bg:0x0000FF
+}[2],��,32ACh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,32B4h,2h,char,Fg: Bg:0x0000FF
+JumpLabel[2],I
+,32B6h,2h,char,Fg: Bg:0x0000FF
+ReleaseButtonAllNoReset[2],�,32C9h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,32CBh,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,32CDh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,32CFh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,32DBh,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,32F1h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3306h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,331Ah,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3326h,2h,char,Fg: Bg:0x0000FF
+}[2],��,333Ch,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3344h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3358h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3364h,2h,char,Fg: Bg:0x0000FF
+}[2],��,337Ah,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3382h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3396h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,33A2h,2h,char,Fg: Bg:0x0000FF
+}[2],��,33B8h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,33C0h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,33D4h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,33E0h,2h,char,Fg: Bg:0x0000FF
+}[2],��,33F6h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,33FEh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3412h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,341Eh,2h,char,Fg: Bg:0x0000FF
+}[2],��,3434h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,343Ch,2h,char,Fg: Bg:0x0000FF
+JumpLabel[2],I
+,343Eh,2h,char,Fg: Bg:0x0000FF
+ReleaseButtonAllNoReset[2],�,3457h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,3459h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,345Bh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,345Dh,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,3469h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,347Fh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3494h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,34A8h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,34B4h,2h,char,Fg: Bg:0x0000FF
+}[2],��,34CAh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,34D2h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,34E6h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,34F2h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3508h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3510h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3524h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3530h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3546h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,354Eh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3562h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,356Eh,2h,char,Fg: Bg:0x0000FF
+}[2],��,3584h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,358Ch,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,35A0h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,35ACh,2h,char,Fg: Bg:0x0000FF
+}[2],��,35C2h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,35CAh,2h,char,Fg: Bg:0x0000FF
+JumpLabel[2],I
+,35CCh,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,35E3h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,35E5h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,35F1h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,35FDh,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF[2],
+,35FFh,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,3601h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,3603h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,360Fh,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,3625h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,363Ah,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,364Eh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,365Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,3670h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3678h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,368Ch,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3698h,2h,char,Fg: Bg:0x0000FF
+}[2],��,36AEh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,36B6h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,36CAh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,36D6h,2h,char,Fg: Bg:0x0000FF
+}[2],��,36ECh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,36F4h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3708h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3714h,2h,char,Fg: Bg:0x0000FF
+}[2],��,372Ah,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3732h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,3746h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,3752h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3768h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,3770h,2h,char,Fg: Bg:0x0000FF
+OpenUrlFiles[2],,3772h,2h,char,Fg: Bg:0x0000FF
+return[2],G
+,3790h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,3792h,2h,char,Fg: Bg:0x0000FF
+InitDG[2],,3794h,2h,char,Fg: Bg:0x0000FF
+GetSysModeNo[2],,3796h,2h,char,Fg: Bg:0x0000FF
+ReleaseButtonAll[2],&
+,379Eh,2h,char,Fg: Bg:0x0000FF
+ReleaseKeyInputall[2],q
+,37A0h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,37A2h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,37B7h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,37C3h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,37C5h,2h,char,Fg: Bg:0x0000FF
+f{[2],=
+,37D1h,2h,char,Fg: Bg:0x0000FF
+EFAllAlpha[2],,37E5h,2h,char,Fg: Bg:0x0000FF
+}[2],��,37ECh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,37F4h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,37F6h,2h,char,Fg: Bg:0x0000FF
+EffectEnd[2],,37F8h,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,37FAh,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,3816h,2h,char,Fg: Bg:0x0000FF
+BakLogONOFF[2],,3830h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3837h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,384Bh,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,3852h,2h,char,Fg: Bg:0x0000FF
+InsKeySelect[2],
+,3854h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,385Bh,2h,char,Fg: Bg:0x0000FF
+GetObjSize[2],[,387Dh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,388Eh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,38A2h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,38AEh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,38BAh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,38C6h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,38D2h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,38DEh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,38EAh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,38F6h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,3902h,2h,char,Fg: Bg:0x0000FF
+}[2],��,390Eh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3916h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,392Ah,2h,char,Fg: Bg:0x0000FF
+[] = [+-*/%&|^] Num[2],,3936h,2h,char,Fg: Bg:0x0000FF
+Num - Num[2],	,396Dh,2h,char,Fg: Bg:0x0000FF
+[] = [+-*/%&|^] Num[2],,397Eh,2h,char,Fg: Bg:0x0000FF
+[] = [+-*/%&|^] Num[2],,399Ah,2h,char,Fg: Bg:0x0000FF
+[] = [+-*/%&|^] Num[2],,39B6h,2h,char,Fg: Bg:0x0000FF
+Num - Num[2],	,39EDh,2h,char,Fg: Bg:0x0000FF
+[] = [+-*/%&|^] Num[2],,39FEh,2h,char,Fg: Bg:0x0000FF
+[] = [+-*/%&|^] Num[2],,3A1Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,3A36h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3A3Eh,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3A52h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3A5Eh,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3A72h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3A97h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3A9Fh,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3AA7h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3AB3h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3AC7h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3AECh,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3AF4h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3B00h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3B14h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3B39h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3B41h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3B4Dh,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3B61h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3B86h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3B8Eh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3B9Ah,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3BAEh,2h,char,Fg: Bg:0x0000FF
+}[2],��,3BD3h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3BDBh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3BE7h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3BFBh,2h,char,Fg: Bg:0x0000FF
+}[2],��,3C20h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3C28h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3C34h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3C48h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3C6Dh,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3C75h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3C81h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3C95h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3CBAh,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3CC2h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3CCEh,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3CE2h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3D07h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3D0Fh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3D1Bh,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3D2Fh,2h,char,Fg: Bg:0x0000FF
+}[2],��,3D54h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3D5Ch,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3D68h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3D7Ch,2h,char,Fg: Bg:0x0000FF
+}[2],��,3DA1h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3DA9h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3DB5h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3DC9h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3DEEh,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3DF6h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3E02h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3E16h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3E3Bh,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3E43h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3E4Fh,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3E63h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3E88h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3E90h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3E9Ch,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3EB0h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3ED5h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3EDDh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3EE9h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3EFDh,2h,char,Fg: Bg:0x0000FF
+}[2],��,3F22h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3F2Ah,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3F36h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3F4Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,3F6Fh,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3F77h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3F83h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3F97h,2h,char,Fg: Bg:0x0000FF
+}[2],��,3FBCh,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,3FC4h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,3FD0h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,3FE4h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4009h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,4011h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,401Dh,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,4031h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4056h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,405Eh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,406Ah,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,407Eh,2h,char,Fg: Bg:0x0000FF
+}[2],��,40A3h,2h,char,Fg: Bg:0x0000FF
+GetShowOBJ[2],Z,40ABh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,40B7h,2h,char,Fg: Bg:0x0000FF
+ObjTrans[2],X,40CBh,2h,char,Fg: Bg:0x0000FF
+}[2],��,40F8h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4100h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4122h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,4136h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,4138h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4144h,2h,char,Fg: Bg:0x0000FF
+EFAllAlpha[2],,4158h,2h,char,Fg: Bg:0x0000FF
+}[2],��,415Fh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,4167h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4169h,2h,char,Fg: Bg:0x0000FF
+if{[2],>
+,4171h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4185h,2h,char,Fg: Bg:0x0000FF
+EFAObjAlpha[2],2,4199h,2h,char,Fg: Bg:0x0000FF
+}[2],��,41A0h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,41A8h,2h,char,Fg: Bg:0x0000FF
+}[2],��,41AAh,2h,char,Fg: Bg:0x0000FF
+empty opcodes[2],,41B0h,2h,char,Fg: Bg:0x00BF60
+}[2],��,41B2h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,41BAh,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,41C6h,2h,char,Fg: Bg:0x0000FF
+AllHideReleaseOBJ[2],a,41C8h,2h,char,Fg: Bg:0x0000FF
+InsKeySelect[2],
+,41CFh,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF[2],
+,41D6h,2h,char,Fg: Bg:0x0000FF
+ReleaseOBJ[2],,41D8h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,41DFh,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,41E1h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4202h,2h,char,Fg: Bg:0x0000FF
+GlobalSave[2],,420Ah,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,4216h,2h,char,Fg: Bg:0x0000FF
+SystemResetEx[2],
+,4227h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,4229h,2h,char,Fg: Bg:0x0000FF
+SetKeyInputCallLabel[2],
+,422Bh,2h,char,Fg: Bg:0x0000FF
+GOTO[2],B
+,4249h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,424Fh,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,4263h,2h,char,Fg: Bg:0x0000FF
+ButtonPush[2],(
+,426Fh,2h,char,Fg: Bg:0x0000FF
+KeyInputPush[2],
+,4271h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,4273h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,4275h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,428Ah,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,429Fh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,42ABh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,42BFh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,42CBh,2h,char,Fg: Bg:0x0000FF
+}[2],��,42E1h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,42E9h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,42EFh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,42FBh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,430Fh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,431Bh,2h,char,Fg: Bg:0x0000FF
+}[2],��,4331h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,4339h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,433Fh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,434Bh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,435Fh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,436Bh,2h,char,Fg: Bg:0x0000FF
+}[2],��,4381h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,4389h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,438Fh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,439Bh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,43AFh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,43BBh,2h,char,Fg: Bg:0x0000FF
+}[2],��,43D1h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,43D9h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,43DFh,2h,char,Fg: Bg:0x0000FF
+else[2],=
+,43EBh,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,43FFh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,440Bh,2h,char,Fg: Bg:0x0000FF
+}[2],��,4421h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4429h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4431h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4439h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4441h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4449h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,445Dh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4469h,2h,char,Fg: Bg:0x0000FF
+}[2],��,447Fh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,4487h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,4489h,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,44AAh,2h,char,Fg: Bg:0x0000FF
+LoadOBJ[2],,44CAh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,44ECh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,44FDh,2h,char,Fg: Bg:0x0000FF
+ObjPosDest[2],,450Eh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,451Fh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,452Bh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,4537h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,4543h,2h,char,Fg: Bg:0x0000FF
+MouseHide[2],h
+,4545h,2h,char,Fg: Bg:0x0000FF
+StopButton[2],'
+,454Ch,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,4553h,2h,char,Fg: Bg:0x0000FF
+SetButtonOBJ[2],!
+,45B0h,2h,char,Fg: Bg:0x0000FF
+SetKeyInputJumpLabel[2],
+,460Ch,2h,char,Fg: Bg:0x0000FF
+SetKeyInputJumpLabel[2],
+,462Fh,2h,char,Fg: Bg:0x0000FF
+SetButtonChain[2],"
+,4652h,2h,char,Fg: Bg:0x0000FF
+StopButton[2],'
+,465Fh,2h,char,Fg: Bg:0x0000FF
+while{[2],?
+,4666h,2h,char,Fg: Bg:0x0000FF
+Wait[2],J
+,467Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,4681h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,4689h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,468Bh,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,46A1h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,46B6h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,46C2h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,46D6h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,46E2h,2h,char,Fg: Bg:0x0000FF
+}[2],��,46F8h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,4700h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,4706h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4712h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4726h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4732h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4748h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,4750h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,4756h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4762h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4776h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4782h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4798h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,47A0h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,47A6h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,47B2h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,47C6h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,47D2h,2h,char,Fg: Bg:0x0000FF
+}[2],��,47E8h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,47F0h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,47F6h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4802h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4816h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4822h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4838h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4840h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4848h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4850h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4858h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4860h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4874h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4880h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4896h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,489Eh,2h,char,Fg: Bg:0x0000FF
+MouseHide[2],h
+,48A0h,2h,char,Fg: Bg:0x0000FF
+ClearMousePushDT[2],<
+,48A7h,2h,char,Fg: Bg:0x0000FF
+KeyInputPop[2],
+,48A9h,2h,char,Fg: Bg:0x0000FF
+ButtonPop[2],)
+,48ABh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,48ADh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,48B9h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,48C5h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,48D1h,2h,char,Fg: Bg:0x0000FF
+}[2],��,48D3h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,48DBh,2h,char,Fg: Bg:0x0000FF
+return[2],G
+,48E7h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,48E9h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,48EBh,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,4901h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,4916h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4922h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4936h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4942h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4958h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,4960h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,4966h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4972h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4986h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4992h,2h,char,Fg: Bg:0x0000FF
+}[2],��,49A8h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,49B0h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,49B6h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,49C2h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,49D6h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,49E2h,2h,char,Fg: Bg:0x0000FF
+}[2],��,49F8h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,4A00h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,4A06h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4A12h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4A26h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4A32h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4A48h,2h,char,Fg: Bg:0x0000FF
+else[2],>
+,4A50h,2h,char,Fg: Bg:0x0000FF
+CheckAudioPlay[2],,4A56h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4A62h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4A76h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4A82h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4A98h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4AA0h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4AA8h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4AB0h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4AB8h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4AC0h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4AD4h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4AE0h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4AF6h,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,4AFEh,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,4B00h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,4B0Ch,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,4B18h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,4B24h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,4B26h,2h,char,Fg: Bg:0x0000FF
+GOTO[2],B
+,4B32h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,4B38h,2h,char,Fg: Bg:0x0000FF
+GetProcOrgData[2],
+,4B3Ah,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,4B41h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF[2],
+,4B4Dh,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,4B4Fh,2h,char,Fg: Bg:0x0000FF
+ReleaseProc[2],
+,4B51h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,4B53h,2h,char,Fg: Bg:0x0000FF
+GetProcOrgData[2],
+,4B55h,2h,char,Fg: Bg:0x0000FF
+ShowOBJ[2],,4B5Ch,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF[2],
+,4B68h,2h,char,Fg: Bg:0x0000FF
+DispWait[2],,4B6Ah,2h,char,Fg: Bg:0x0000FF
+ReleaseProc[2],
+,4B6Ch,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4B6Eh,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4B7Ah,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4B9Ch,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4BB0h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityON[2],
+,4BBCh,2h,char,Fg: Bg:0x0000FF
+RAND[2],,4BBEh,2h,char,Fg: Bg:0x0000FF
+while[2],?
+,4BCFh,2h,char,Fg: Bg:0x0000FF
+RAND[2],,4BE3h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4BF4h,2h,char,Fg: Bg:0x0000FF
+[] = Num[2],,4BFCh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4C08h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4C1Ch,2h,char,Fg: Bg:0x0000FF
+}[2],��,4C40h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4C48h,2h,char,Fg: Bg:0x0000FF
+AudioPlay[2],,4C5Ch,2h,char,Fg: Bg:0x0000FF
+}[2],��,4C80h,2h,char,Fg: Bg:0x0000FF
+ProcPriorityOFF[2],
+,4C88h,2h,char,Fg: Bg:0x0000FF
+AudioWaitNotSkip[2],,4C8Ah,2h,char,Fg: Bg:0x0000FF
+}[2],��,4C91h,2h,char,Fg: Bg:0x0000FF
+AudioRepeat[2],,4C99h,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,4CA5h,2h,char,Fg: Bg:0x0000FF
+AudioFadeInTime[2],,4CB9h,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,4CC5h,2h,char,Fg: Bg:0x0000FF
+SetStr[2],,4CC7h,2h,char,Fg: Bg:0x0000FF
+StrPrintf[2],,4CD8h,2h,char,Fg: Bg:0x0000FF
+BgmPlay[2],,4CEDh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,4CF4h,2h,char,Fg: Bg:0x0000FF
+}[2],��,4CF6h,2h,char,Fg: Bg:0x0000FF
+ReleaseProc[2],
+,4CFEh,2h,char,Fg: Bg:0x0000FF
