@@ -1,5 +1,11 @@
 Name,Value,Start,Size,Type,Color
+SDTKey[9],�ﾄﾒsA,222h,9h,char,Fg: Bg:0xBF6000
 DebugIf{[2],,22Bh,2h,char,Fg: Bg:0x0000FF
+if{[2],=
+,231h,2h,char,Fg: Bg:0x0000FF
+FarCallLabel[2],D
+,245h,2h,char,Fg: Bg:0x0000FF
+}[2],D�,256h,2h,char,Fg: Bg:0x0000FF
 [] = Num[2],,2A5h,2h,char,Fg: Bg:0x0000FF
 [] = Num[2],,2B1h,2h,char,Fg: Bg:0x0000FF
 [] = Num[2],,2BFh,2h,char,Fg: Bg:0x0000FF
@@ -25,18 +31,29 @@ if{[1],
 ,3E5h,1h,char,Fg: Bg:0x0000FF
 [] = Num[2],,3F8h,2h,char,Fg: Bg:0x0000FF
 empty opcodes[4],�,414h,4h,char,Fg: Bg:0x00BF60
+GOTO[2],B
+,418h,2h,char,Fg: Bg:0x0000FF
 }[2],��,41Eh,2h,char,Fg: Bg:0x0000FF
-if{[0],,426h,0h,char,Fg: Bg:0x0000FF
+if{[2],=
+,426h,2h,char,Fg: Bg:0x0000FF
 if{[1],
 ,427h,1h,char,Fg: Bg:0x0000FF
+GOTO[2],B
+,43Ah,2h,char,Fg: Bg:0x0000FF
 }[2],��,440h,2h,char,Fg: Bg:0x0000FF
-if{[0],,448h,0h,char,Fg: Bg:0x0000FF
+if{[2],=
+,448h,2h,char,Fg: Bg:0x0000FF
 if{[1],
 ,449h,1h,char,Fg: Bg:0x0000FF
+GOTO[2],B
+,45Ch,2h,char,Fg: Bg:0x0000FF
 }[2],��,462h,2h,char,Fg: Bg:0x0000FF
-if{[0],,46Ah,0h,char,Fg: Bg:0x0000FF
+if{[2],=
+,46Ah,2h,char,Fg: Bg:0x0000FF
 if{[1],
 ,46Bh,1h,char,Fg: Bg:0x0000FF
+GOTO[2],B
+,47Eh,2h,char,Fg: Bg:0x0000FF
 }[2],��,484h,2h,char,Fg: Bg:0x0000FF
 DebugMessage[2],,48Ch,2h,char,Fg: Bg:0x0000FF
 }[2],��,4A4h,2h,char,Fg: Bg:0x0000FF
@@ -146,6 +163,10 @@ SetStr[2],,A08h,2h,char,Fg: Bg:0x0000FF
 LoadOBJ[2],,A22h,2h,char,Fg: Bg:0x0000FF
 ObjPosDest[2],,A2Eh,2h,char,Fg: Bg:0x0000FF
 ShowOBJ[2],,A3Fh,2h,char,Fg: Bg:0x0000FF
+MacroPriority[2],p
+,A4Bh,2h,char,Fg: Bg:0x0000FF
+MacroPriority_Set[2],o
+,A4Dh,2h,char,Fg: Bg:0x0000FF
 [] = Num[2],,A4Fh,2h,char,Fg: Bg:0x0000FF
 [] = Num[2],,A5Bh,2h,char,Fg: Bg:0x0000FF
 [] = Num[2],,A67h,2h,char,Fg: Bg:0x0000FF
