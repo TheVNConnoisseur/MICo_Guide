@@ -59,4 +59,4 @@ Repository with information related to the **MICo engine**, used in [Valkyria](h
 
 If for some reason some functions from IDA's decompilation don't seem to make too much sense in C, take a good look at this article of theirs: [https://hex-rays.com/blog/igors-tip-of-the-week-67-decompiler-helpers](https://hex-rays.com/blog/igors-tip-of-the-week-67-decompiler-helpers)
 
-For making the decompilation possible, due to variable reused, this guide was followed: [https://hex-rays.com/blog/igors-tip-of-the-week-79-handling-variable-reuse](https://hex-rays.com/blog/igors-tip-of-the-week-79-handling-variable-reuse)
+For making the decompilation possible, due to some variables being reused, this guide was followed: [https://hex-rays.com/blog/igors-tip-of-the-week-79-handling-variable-reuse](https://hex-rays.com/blog/igors-tip-of-the-week-79-handling-variable-reuse)
